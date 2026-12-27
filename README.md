@@ -15,4 +15,6 @@ npm run dev
 
 ## Deploy
 
-Pushes to `prod` build the site and deploy it to GitHub Pages (`acdev.app`). Pushes to `main` do not deploy. `./deploy.sh` merges `main` into `prod` and pushes.
+Just push to `main` and hit Deploy on the dashboard.
+
+~~Pushes to `prod` build the site and deploy it to GitHub Pages (`acdev.app`). Pushes to `main` do not deploy. `./deploy.sh` merges `main` into `prod` and pushes.~~
