@@ -2,6 +2,7 @@
 import { Image } from "astro:assets";
 import installGuide from "../assets/installation_guide_towerlab_v5.png";
 
+const portfolioUrl = "https://acdev.app";
 const storeUrl = "https://create.roblox.com/store/asset/133318993241310/TowerLab";
 const discordUrl = "https://discord.gg/482Qm6kUJ3";
 const repoUrl = "https://github.com/towerlabstudio/towerlab-plugin";
@@ -12,7 +13,14 @@ const repoUrl = "https://github.com/towerlabstudio/towerlab-plugin";
 		the convenient<br>tower building plugin
 	</h1>
 	<p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-		TowerLab is a toolkit for Roblox tower builders, with convenient and useful tools. all in one plugin. made by captivator (captivater)
+		TowerLab is a toolkit for Roblox tower builders, with convenient and useful tools. all in one plugin. made by <a
+		href={portfolioUrl}
+		target="_blank"
+		rel="noreferrer"
+		class="link-accent"
+	>
+		acdev
+	</a> (Roblox: captivater, Discord: captivator)
 	</p>
 	<div class="mt-8 flex flex-wrap items-center justify-center gap-3">
 		<button
@@ -87,7 +95,7 @@ const repoUrl = "https://github.com/towerlabstudio/towerlab-plugin";
 						href={storeUrl}
 						target="_blank"
 						rel="noreferrer"
-						class="font-semibold text-accent underline decoration-accent/40 underline-offset-4 transition hover:decoration-accent"
+						class="link-accent"
 					>
 						Creator Store
 					</a>
