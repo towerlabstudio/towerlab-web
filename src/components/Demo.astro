@@ -1,16 +1,18 @@
 ---
 interface Props {
-	title: string;
-	explainer: string;
-	video: string;
+	title: string
+	explainer: string
+	video: string
 }
 
-const { title, explainer, video } = Astro.props;
+const { title, explainer, video } = Astro.props
 ---
 
 <article class="grid items-center gap-8 md:grid-cols-2 md:gap-12">
 	<div>
-		<h3 class="text-xl font-semibold tracking-tight sm:text-2xl">{title}</h3>
+		<h3 class="text-xl font-semibold tracking-tight sm:text-2xl">
+			{title}
+		</h3>
 		<p class="mt-3 text-base leading-relaxed text-muted">{explainer}</p>
 	</div>
 	<video

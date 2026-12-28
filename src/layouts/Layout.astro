@@ -1,28 +1,49 @@
 ---
-import "../styles/global.css";
+import '../styles/global.css'
 
 interface Props {
-	title?: string;
-	description?: string;
+	title?: string
+	description?: string
 }
 
 const {
-	title = "TowerLab",
-	description = "TowerLab is a toolkit for Roblox tower builders, with convenient and useful tools. all in one plugin",
-} = Astro.props;
+	title = 'TowerLab',
+	description = 'TowerLab is a toolkit for Roblox tower builders, with convenient and useful tools. all in one plugin',
+} = Astro.props
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
 		<title>{title}</title>
-		<meta name="description" content={description} />
-		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-		<script defer src="https://analytics.acdev.app/script.js" data-website-id="fb7cf835-da35-436b-923b-e2c262b53848"></script>
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<meta
+			name="description"
+			content={description}
+		/>
+		<link
+			rel="icon"
+			href="/favicon.svg"
+			type="image/svg+xml"
+		/>
+		<script
+			defer
+			src="https://analytics.acdev.app/script.js"
+			data-website-id="fb7cf835-da35-436b-923b-e2c262b53848"
+		></script>
+		<link
+			rel="preconnect"
+			href="https://fonts.googleapis.com"
+		/>
+		<link
+			rel="preconnect"
+			href="https://fonts.gstatic.com"
+			crossorigin
+		/>
 		<link
 			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
 			rel="stylesheet"

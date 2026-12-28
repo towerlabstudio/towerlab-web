@@ -5,4 +5,4 @@ export default {
 	roblox: "https://www.roblox.com/users/933789027",
 	creatorStore:
 		"https://create.roblox.com/store/asset/133318993241310/TowerLab",
-};
+}
