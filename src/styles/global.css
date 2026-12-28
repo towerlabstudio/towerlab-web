@@ -34,3 +34,31 @@ button:focus-visible {
 	outline: 2px solid var(--color-accent);
 	outline-offset: 3px;
 }
+
+.install-guide {
+	display: grid;
+	grid-template-rows: 0fr;
+	margin-top: 0;
+	opacity: 0;
+	transition:
+		grid-template-rows 0.5s ease,
+		margin-top 0.5s ease,
+		opacity 0.35s ease;
+}
+
+.install-guide[data-open="true"] {
+	grid-template-rows: 1fr;
+	margin-top: 2.5rem;
+	opacity: 1;
+}
+
+.install-guide-inner {
+	min-height: 0;
+	overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.install-guide {
+		transition: none;
+	}
+}

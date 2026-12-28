@@ -1,4 +1,7 @@
 ---
+import { Image } from "astro:assets";
+import installGuide from "../assets/installation_guide_towerlab_v5.png";
+
 const storeUrl = "https://create.roblox.com/store/asset/133318993241310/TowerLab";
 const discordUrl = "https://discord.gg/482Qm6kUJ3";
 ---
@@ -11,10 +14,11 @@ const discordUrl = "https://discord.gg/482Qm6kUJ3";
 		TowerLab is a toolkit for Roblox tower builders, with convenient and useful tools. all in one plugin
 	</p>
 	<div class="mt-8 flex flex-wrap items-center justify-center gap-3">
-		<a
-			href={storeUrl}
-			target="_blank"
-			rel="noreferrer"
+		<button
+			type="button"
+			id="get-towerlab"
+			aria-expanded="false"
+			aria-controls="install-guide"
 			class="inline-flex h-11 items-center gap-2 rounded-lg bg-accent px-5 text-sm font-semibold text-accent-text transition hover:brightness-110 active:brightness-90"
 		>
 			<svg
@@ -26,7 +30,7 @@ const discordUrl = "https://discord.gg/482Qm6kUJ3";
 				<path d="M 13.936 15.356 L 1.826 12.112 L 0 18.93 L 18.928 24 L 21.608 14.01 L 14.79 12.18 L 13.936 15.356 Z M 5.072 0 L 2.394 9.992 L 9.21 11.822 L 10.064 8.644 L 22.174 11.89 L 24 5.072 L 5.072 0 Z"></path>
 			</svg>
 			Get TowerLab
-		</a>
+		</button>
 		<a
 			href={discordUrl}
 			target="_blank"
@@ -43,4 +47,49 @@ const discordUrl = "https://discord.gg/482Qm6kUJ3";
 			Join Discord
 		</a>
 	</div>
+
+	<div id="install-guide" class="install-guide" data-open="false" inert>
+		<div class="install-guide-inner">
+			<div class="rounded-2xl border border-border bg-surface px-4 py-6 text-left sm:px-6 sm:py-8">
+				<p class="text-center text-base text-text sm:text-lg">
+					To install TowerLab...
+				</p>
+				<Image
+					src={installGuide}
+					alt="How to install TowerLab from the Creator Store in Roblox Studio"
+					class="mt-5 w-full rounded-xl border border-border"
+					widths={[640, 960, 1280, 1600]}
+					sizes="(min-width: 1024px) 960px, 100vw"
+				/>
+				<p class="mt-5 text-center text-base text-muted">
+					...or you can find it on the&nbsp;
+					<a
+						href={storeUrl}
+						target="_blank"
+						rel="noreferrer"
+						class="font-semibold text-accent underline decoration-accent/40 underline-offset-4 transition hover:decoration-accent"
+					>
+						Creator Store
+					</a>
+				</p>
+			</div>
+		</div>
+	</div>
 </section>
+
+<script>
+	const button = document.getElementById("get-towerlab");
+	const panel = document.getElementById("install-guide");
+
+	button?.addEventListener("click", () => {
+		const open = panel?.getAttribute("data-open") === "true";
+		const next = open ? "false" : "true";
+		panel?.setAttribute("data-open", next);
+		button.setAttribute("aria-expanded", next);
+		if (next === "true") {
+			panel?.removeAttribute("inert");
+		} else {
+			panel?.setAttribute("inert", "");
+		}
+	});
+</script>
