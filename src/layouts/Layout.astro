@@ -8,7 +8,7 @@ interface Props {
 
 const {
 	title = 'TowerLab',
-	description = 'TowerLab is a toolkit for Roblox tower builders, with convenient and useful tools. all in one plugin',
+	description = 'TowerLab is a collection of useful tools for Roblox tower builders, all packed into one plugin. made by acdev / captivator',
 } = Astro.props
 ---
 
@@ -24,6 +24,30 @@ const {
 		<meta
 			name="description"
 			content={description}
+		/>
+		<meta
+			property="og:title"
+			content={title}
+		/>
+		<meta
+			property="og:description"
+			content={description}
+		/>
+		<meta
+			property="og:image"
+			content="https://towerlab.acdev.app/favicon.png"
+		/>
+		<meta
+			property="og:image:width"
+			content="512"
+		/>
+		<meta
+			property="og:image:height"
+			content="512"
+		/>
+		<meta
+			property="og:type"
+			content="website"
 		/>
 		<link
 			rel="icon"
