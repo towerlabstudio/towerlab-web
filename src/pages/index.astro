@@ -5,9 +5,7 @@ import Footer from '../components/Footer.astro'
 import PluginHeader from '../components/PluginHeader.astro'
 import Demo from '../components/Demo.astro'
 import { sections } from '../data/demos'
-
-const robloxUrl = 'https://www.roblox.com/users/933789027'
-const discordUrl = 'https://discord.gg/482Qm6kUJ3'
+import links from '../data/links'
 ---
 
 <Layout>
@@ -41,7 +39,7 @@ const discordUrl = 'https://discord.gg/482Qm6kUJ3'
 
 		<div class="flex flex-wrap justify-center gap-3">
 			<a
-				href={robloxUrl}
+				href={links.roblox}
 				target="_blank"
 				rel="noreferrer"
 				class="link-button"
@@ -49,7 +47,7 @@ const discordUrl = 'https://discord.gg/482Qm6kUJ3'
 				Roblox
 			</a>
 			<a
-				href={discordUrl}
+				href={links.discord}
 				target="_blank"
 				rel="noreferrer"
 				class="link-button"
