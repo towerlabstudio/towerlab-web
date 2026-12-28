@@ -1,6 +1,7 @@
 import type { ImageMetadata } from "astro";
-import geometryIcon from "../assets/ButtonManager_Icon_256.png";
+import geometryIcon from "../assets/GeometryTools_Icon_256.png";
 import boxSelectIcon from "../assets/BoxSelect_Icon_256.png";
+import buttonIcon from "../assets/ButtonManager_Icon_256.png";
 import lightingIcon from "../assets/LightingChangerPreview_Icon_256.png";
 import cutVideo from "../assets/videos/cut into part 2026-12-28_01-27-44.mp4";
 import frameVideo from "../assets/videos/frame 2026-12-28_00-55-52.mp4";
